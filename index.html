@@ -4975,7 +4975,12 @@ function handleExceedMode(dimValue, limit, mode, unitPrice, w, h, item) {
                         .payment-section { margin-top: 20px; font-size: 8px; }
                         .payment-section p { margin-bottom: 2px; }
                         .payment-section strong { font-size: 9px; font-weight: bold; }
-                        .signature-section { margin-top: 20px; display: flex; justify-content: space-between; }
+                        .signature-section { margin-top: 24px; display: flex; justify-content: space-between; gap: 28px; page-break-inside: avoid; break-inside: avoid; }
+                        .sig-title { font-size: 9px; font-weight: bold; color: #4A4A3D; letter-spacing: .5px; margin-bottom: 4px; }
+                        .sig-row { display: flex; align-items: flex-end; margin-top: 14px; }
+                        .sig-row.sig-space { min-height: 38px; }
+                        .sig-label { font-size: 8.5px; color: #333; width: 62px; flex: none; }
+                        .sig-line { flex: 1; border-bottom: 1px solid #333; font-size: 9px; color: #111; padding: 0 4px 2px; min-height: 15px; }
                         .signature-box { width: 45%; }
                         .signature-box p { margin-bottom: 3px; font-size: 9px; }
                         .signature-line { border-top: 1px solid #333; margin-top: 30px; padding-top: 5px; font-size: 8px; }
@@ -5354,6 +5359,20 @@ function handleExceedMode(dimValue, limit, mode, unitPrice, w, h, item) {
                         <p>Nothing contained in these Terms and Conditions or the commercial warranties provided herein shall exclude, restrict or otherwise prejudice any statutory rights or remedies that cannot lawfully be excluded or restricted.</p>
                         <h5>I.7 Acknowledgement and Acceptance</h5>
                         <p>By signing this Quotation, confirming the Order in writing or making any payment in respect of the Order after having received and been afforded a reasonable opportunity to review this Quotation and the accompanying Terms and Conditions, the Buyer acknowledges that the Buyer has read, understood and agreed to be bound by these Terms and Conditions.</p>
+                    </div>
+                    <div class="signature-section">
+                        <div class="signature-box">
+                            <div class="sig-title">SALES PERSON</div>
+                            <div class="sig-row sig-space"><span class="sig-label">Signature:</span><span class="sig-line"></span></div>
+                            <div class="sig-row"><span class="sig-label">Name:</span><span class="sig-line">${salesperson}</span></div>
+                            <div class="sig-row"><span class="sig-label">Date:</span><span class="sig-line"></span></div>
+                        </div>
+                        <div class="signature-box">
+                            <div class="sig-title">CUSTOMER</div>
+                            <div class="sig-row sig-space"><span class="sig-label">Signature:</span><span class="sig-line"></span></div>
+                            <div class="sig-row"><span class="sig-label">Name:</span><span class="sig-line">${customerName}</span></div>
+                            <div class="sig-row"><span class="sig-label">Date:</span><span class="sig-line"></span></div>
+                        </div>
                     </div>
 
                 <\/body>
