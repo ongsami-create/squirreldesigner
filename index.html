@@ -5012,10 +5012,12 @@ function handleExceedMode(dimValue, limit, mode, unitPrice, w, h, item) {
                     <\/style>
                 <\/head>
                 <body>
-                    <h1 style="font-size:28px;color:#4A4A3D;margin-bottom:10px;font-weight:bold;text-align:left;">QUOTATION</h1>
+                    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:15px;border-bottom:2px solid #4A4A3D;padding-bottom:10px;">
+                        <div style="flex:1;min-width:0;">
+                            <h1 style="font-size:28px;color:#4A4A3D;margin:0 0 10px;font-weight:bold;text-align:left;">QUOTATION</h1>
+                            <div class="customer-info">
                     
-                    <div style="display:flex;justify-content:space-between;margin-bottom:15px;border-bottom:2px solid #4A4A3D;padding-bottom:10px;">
-                        <div class="customer-info">
+
                             <p><strong>Date:</strong> <span>${date}</span></p>
                             ${projNo ? `<p><strong>Proj No:</strong> <span>${projNo}</span></p>` : ''}
                             <p><strong>Customer Name:</strong> <span>${customerName}</span></p>
@@ -5023,7 +5025,8 @@ function handleExceedMode(dimValue, limit, mode, unitPrice, w, h, item) {
                             <p><strong>Customer Contact:</strong> <span>${customerContact}</span></p>
                             <p><strong>Customer Address:</strong> <span>${customerAddress}</span></p>
                         </div>
-                        <div class="logo-info">
+                        </div>
+                        <div class="logo-info" style="flex:none;">
                             <img src="${window.location.origin}${window.location.pathname.replace('index.html', '')}logo-new.png" alt="Squirrel Designer" onerror="this.style.display='none';"><br>
                             <p class="company-name">VIDI FURNITURE SDN BHD 502683P</p>
                             <p>104 TO 110 JALAN SRI SULONG 1<br>
